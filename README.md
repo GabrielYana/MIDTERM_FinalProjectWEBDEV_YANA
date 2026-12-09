@@ -1,4 +1,4 @@
-# PrivySpace
+# PrivySpace - Jose Gabriel P Yana WebDev
 
 PrivySpace is our midterm social media website, with a FastAPI backend added for the final project. Gi-keep ra nako ang original HTML, CSS, and JavaScript design. I added registration, login, JWT, and user access checking.
 
